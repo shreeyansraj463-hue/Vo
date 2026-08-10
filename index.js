@@ -11,11 +11,8 @@ const black = 0x000000;
 const yellow = 0xffc800;
 const red = 0xff0000;
 const purple = 0xa200ff;
-const green = 0x03fc2c;
-const blue = 0x031cfc;
-const cyan = 0x03d3fc;
-const pink = 0xff7dcd;
 const lightYellow = 0xffe97d;
+const pink = 0xff7dcd;
 
 //SCENE
 const scene = new THREE.Scene();
@@ -231,7 +228,7 @@ if (closeFormBtn && contactFormWrap) {
   });
 }
 
-// AMBIENT SOUND TOGGLE (Water Lapping Wind.mp3)
+// AMBIENT SOUND TOGGLE
 const ambientSound = new Audio("./Water Lapping Wind.mp3");
 ambientSound.loop = true;
 ambientSound.volume = 0.6;
