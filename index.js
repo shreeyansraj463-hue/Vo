@@ -213,6 +213,27 @@ document.querySelector(".hamburger").addEventListener("click", function () {
   }
 });
 
+// AMBIENT SOUND TOGGLE (Water Lapping Wind.mp3)
+const ambientSound = new Audio("./Water Lapping Wind.mp3");
+let soundOn = false;
+const soundButton = document.querySelector(".sound");
+
+if (soundButton) {
+  soundButton.addEventListener("click", function () {
+    if (soundOn === true) {
+      this.style.opacity = 0.6;
+      ambientSound.pause();
+      soundOn = false;
+    } else {
+      this.style.opacity = 1;
+      ambientSound.play().catch(e => console.log("Audio play failed:", e));
+      ambientSound.volume = 0.6;
+      ambientSound.loop = true;
+      soundOn = true;
+    }
+  });
+}
+
 //ANIMATION LOOP
 const animate = () => {
   particlesGroup.rotation.y += 0.004;
