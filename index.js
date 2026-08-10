@@ -213,23 +213,44 @@ document.querySelector(".hamburger").addEventListener("click", function () {
   }
 });
 
+//CONTACT FORM TOGGLE
+const contactFormWrap = document.querySelector("#contactForm");
+const sendMsgBtn = document.querySelector(".secMail");
+const closeFormBtn = document.querySelector("#closeContactForm");
+
+if (sendMsgBtn && contactFormWrap) {
+  sendMsgBtn.addEventListener("click", () => {
+    contactFormWrap.classList.remove("hidden_layer");
+    setTimeout(() => { contactFormWrap.style.opacity = 1; }, 10);
+  });
+}
+if (closeFormBtn && contactFormWrap) {
+  closeFormBtn.addEventListener("click", () => {
+    contactFormWrap.style.opacity = 0;
+    setTimeout(() => { contactFormWrap.classList.add("hidden_layer"); }, 500);
+  });
+}
+
 // AMBIENT SOUND TOGGLE (Water Lapping Wind.mp3)
 const ambientSound = new Audio("./Water Lapping Wind.mp3");
+ambientSound.loop = true;
+ambientSound.volume = 0.6;
 let soundOn = false;
 const soundButton = document.querySelector(".sound");
 
 if (soundButton) {
   soundButton.addEventListener("click", function () {
-    if (soundOn === true) {
-      this.style.opacity = 0.6;
+    if (soundOn) {
       ambientSound.pause();
       soundOn = false;
+      this.style.opacity = 0.6;
     } else {
-      this.style.opacity = 1;
-      ambientSound.play().catch(e => console.log("Audio play failed:", e));
-      ambientSound.volume = 0.6;
-      ambientSound.loop = true;
-      soundOn = true;
+      ambientSound.play().then(() => {
+        soundOn = true;
+        this.style.opacity = 1;
+      }).catch(error => {
+        console.log("Audio playback prevented by browser policy:", error);
+      });
     }
   });
 }
