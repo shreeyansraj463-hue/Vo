@@ -9,7 +9,7 @@ body {
   box-sizing: border-box;
   overflow-x: hidden;
   overflow-y: scroll;
-  cursor: url("./icons/cursor-yellow.webp"), auto;
+  cursor: url("./IMG-20260810-WA0008.jpg"), auto;
 }
 ::-webkit-scrollbar {
   width: 0;
@@ -17,7 +17,7 @@ body {
 }
 
 a {
-  cursor: url("./icons/pointer-yellow.webp"), pointer;
+  cursor: url("./IMG-20260810-WA0009.jpg"), pointer;
 }
 
 .webgl {
@@ -173,7 +173,7 @@ nav {
   margin: 6px auto;
   transition: all 0.3s ease-in-out;
 }
-.hamburger:hover { cursor: url("./icons/pointer-yellow.webp"), pointer; }
+.hamburger:hover { cursor: url("./IMG-20260810-WA0009.jpg"), pointer; }
 .hamburger.is-active .line:nth-child(1) { width: 20px; translate: -7px 12px; rotate: 45deg; }
 .hamburger.is-active .line:nth-child(2) { opacity: 0; }
 .hamburger.is-active .line:nth-child(3) { opacity: 0; }
@@ -298,10 +298,6 @@ section {
   flex-wrap: wrap;
   gap: 10px;
 }
-.softwareIcon {
-  width: 3vh;
-  height: 3vh;
-}
 
 .secPortTit {
   flex-wrap: wrap;
@@ -372,21 +368,6 @@ section {
   text-align: center;
 }
 
-.projectImage {
-  width: 100%;
-  display: flex;
-  justify-content: flex-start;
-}
-.imageWrap {
-  display: flex;
-  justify-content: flex-start;
-  transition: all 0.5s ease-in-out;
-}
-.picture {
-  width: 30vw;
-  height: auto;
-}
-
 .projectSoftware {
   width: 100%;
   padding: 25px 20px 90px 20px;
@@ -396,33 +377,6 @@ section {
   align-items: center;
   gap: 15px;
   flex-wrap: wrap;
-}
-
-.leftright {
-  position: absolute;
-  top: 36vh;
-  width: 50px;
-  height: 50px;
-  border: none;
-  z-index: 10;
-  animation: sound 4s ease-in-out infinite;
-  opacity: 0.5;
-}
-.leftright:nth-of-type(1) {
-  background: url("./icons/icon-slide-prev-100.webp") no-repeat;
-  background-size: cover;
-  left: 0;
-  transform: translateX(calc(20vw - 30px));
-}
-.leftright:nth-of-type(2) {
-  background: url("./icons/icon-slide-next-100.webp") no-repeat;
-  background-size: cover;
-  right: 0;
-  transform: translateX(calc(-20vw + 30px));
-}
-.leftright:hover {
-  cursor: url("./icons/pointer-yellow.webp"), pointer;
-  opacity: 1;
 }
 
 .sec5Tit {
@@ -479,7 +433,7 @@ section {
   animation: moveGradient 8s alternate infinite;
 }
 .secMail:hover {
-  cursor: url("./icons/pointer-yellow.webp"), pointer;
+  cursor: url("./IMG-20260810-WA0009.jpg"), pointer;
   font-weight: bolder;
   box-shadow: 0px 0 15px 0 rgb(255, 145, 0);
 }
@@ -541,11 +495,11 @@ section {
   height: 30px;
   border: none;
   z-index: 10;
-  background: url("./icons/icon-close-100.webp") no-repeat;
+  background: url("./IMG-20260810-WA0023.jpg") no-repeat;
   background-size: cover;
   opacity: 0.4;
 }
-.close_button:hover { cursor: url("./icons/pointer-yellow.webp"), pointer; opacity: 1; }
+.close_button:hover { cursor: url("./IMG-20260810-WA0009.jpg"), pointer; opacity: 1; }
 
 .contact_form {
   width: 100%;
@@ -563,7 +517,7 @@ input, textarea {
   font-family: "Josefin Sans", sans-serif;
   font-size: 18px;
   caret-color: white;
-  cursor: url("./icons/pointer-yellow.webp"), pointer;
+  cursor: url("./IMG-20260810-WA0009.jpg"), pointer;
 }
 input { height: 30px; }
 textarea { padding: 0 0 20px 10px; resize: none; }
@@ -605,7 +559,7 @@ textarea:focus, input:focus { outline: none; }
   50% { opacity: 1; }
 }
 
-.content1, .content2, .content3, .content4, .content5, .content6 {
+.content1, .content2, .content3, .content4, .content5 {
   opacity: 0;
   translate: 0 80px;
 }
@@ -643,7 +597,7 @@ footer {
   width: 34px;
   height: 34px;
   margin-top: 3px;
-  background: url("./icons/icon-top-arrow-64.webp") no-repeat;
+  background: url("./IMG-20260810-WA0010.jpg") no-repeat;
   background-size: cover;
   opacity: 0.3;
 }
@@ -653,11 +607,11 @@ footer {
   width: 40px;
   height: 40px;
   border: none;
-  background: url("./icons/icon-mute-96.webp") no-repeat;
+  background: url("./IMG-20260810-WA0015.jpg") no-repeat;
   background-size: cover;
   opacity: 0.6;
 }
-.sound:hover { cursor: url("./icons/pointer-yellow.webp"), pointer; }
+.sound:hover { cursor: url("./IMG-20260810-WA0009.jpg"), pointer; }
 
 .copyright {
   display: none;
@@ -672,7 +626,7 @@ footer {
 @media only screen and (max-width: 820px) {
   .sec2Part { max-width: 70vw; }
   .lineSec2 { width: 30vw; }
-  .project, .picture, .projectDes { width: 65vw; }
+  .project, .projectDes { width: 65vw; }
 }
 @media only screen and (max-width: 480px) {
   nav { padding: 30px 10vw 50px 10vw; }
