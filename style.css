@@ -274,7 +274,6 @@ section {
   gap: 8px;
 }
 
-/* Styles for profile photo showcase in section 2 */
 .profilePhotoContainer {
   margin: 15px 0;
   width: 140px;
@@ -429,6 +428,37 @@ section {
   gap: 20px;
   font-family: "Josefin Sans", sans-serif;
   font-size: 20px;
+}
+
+.secWhatsApp {
+  position: relative;
+  width: 220px;
+  height: 40px;
+  border-radius: 10px;
+  box-shadow: 1px 0 10px 0 rgb(0, 255, 128);
+  background: linear-gradient(132deg, #25D366, #128C7E, #075E54);
+  background-size: 300%;
+  background-position: 0;
+  animation: moveGradient 8s alternate infinite;
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+  color: white;
+}
+.whatsappIcon {
+  width: 25px;
+  height: 25px;
+  margin-left: 12px;
+  margin-right: 15px;
+  z-index: 10;
+}
+.secWhatsApp:hover {
+  box-shadow: 0px 0 15px 0 rgb(0, 255, 128);
+}
+.whatsappNumber {
+  z-index: 10;
+  font-size: 16px;
+  font-weight: bold;
 }
 
 .secMail {
